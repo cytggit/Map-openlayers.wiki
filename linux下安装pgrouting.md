@@ -24,4 +24,5 @@
 ## **安装pgrouting**
 * 下载：[https://github.com/pgRouting/pgrouting/releases](https://github.com/pgRouting/pgrouting/releases)
 * 编译：mkdir build && cd build && cmake  .. && make && sudo make install
+* 生成的libpgrouting-2.3.so放入/usr/pgsql-9.4/lib/，sql放入/usr/pgsql-9.4/share/extension
 
