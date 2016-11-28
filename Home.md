@@ -1,1 +1,1 @@
-Welcome to the something wiki!
+工作中遇到问题的一些记录
