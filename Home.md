@@ -1,5 +1,24 @@
 工作中遇到问题的一些记录
 
+### メモ
+
+* 平台：centos
+
+* 数据库：postgresql+postgis（boost）
+
+* 绘图：arcgis（Data Interoperability），qgis
+
+* 式样：udig（sld）
+
+* 发布：geoserver（jdk）
+
+* 前端：html+js+ol3
+
+* 空间计算：pgronting
+
+		http://www.linuxidc.com/Linux/2013-07/87575.htm
+		http://doc.cgal.org/latest/Manual/installation.html#title8
+
 ### 工具安装
 
 arcgis安装插件data interoperability：[戳这里](https://github.com/cytggit/something/wiki/arcgis%E5%AE%89%E8%A3%85%E6%8F%92%E4%BB%B6data-interoperability)
