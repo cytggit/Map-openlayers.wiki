@@ -1,1 +1,24 @@
 工作中遇到问题的一些记录
+
+### 工具安装
+
+arcgis安装插件data interoperability：[戳这里](https://github.com/cytggit/something/wiki/arcgis%E5%AE%89%E8%A3%85%E6%8F%92%E4%BB%B6data-interoperability)
+
+linux下安装postgresql postgis：[戳这里](https://github.com/cytggit/something/wiki/linux%E4%B8%8B%E5%AE%89%E8%A3%85postgresql-postgis)
+
+linux下安装pgrouting：[戳这里](https://github.com/cytggit/something/wiki/linux%E4%B8%8B%E5%AE%89%E8%A3%85pgrouting)
+
+linux下的工具安装：[戳这里](https://github.com/cytggit/something/wiki/linux%E4%B8%8B%E7%9A%84%E5%B7%A5%E5%85%B7%E5%AE%89%E8%A3%85)
+
+### 处理数据源
+
+arcgis：cad2shp：[戳这里](https://github.com/cytggit/something/wiki/arcgis%EF%BC%9Acad2shp)
+
+qgis：shp2csv：[戳这里](https://github.com/cytggit/something/wiki/qgis%EF%BC%9Ashp2csv)
+
+
+### webgis应用
+
+geoserver发布图层：[戳这里](https://github.com/cytggit/something/wiki/geoserver%E5%8F%91%E5%B8%83%E5%9B%BE%E5%B1%82)
+
+路径规划的应用：[戳这里](https://github.com/cytggit/something/wiki/%E8%B7%AF%E5%BE%84%E8%A7%84%E5%88%92%E7%9A%84%E5%BA%94%E7%94%A8)
