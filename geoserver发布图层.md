@@ -55,9 +55,10 @@
         1. Layer Preview；
         2. 选择添加的图层并点击Openlayers；
 
-六. 前端调用
+### 前端调用
 
-        1. WMS 一般：		
+* WMS 一般：	
+	
 		var wmsLayer = new ol.layer.Tile({
 			source: new ol.source.TileWMS({
 				url: 'http://localhost:8088/geoserver/wanhuayuan/wms',
@@ -65,7 +66,8 @@
 			})
 		});
 
-        2. WFS heatmap：
+* WFS heatmap：
+
 		var wfsparam = {
 			service: 'WFS',
 			version: '1.1.0',
@@ -97,7 +99,7 @@
 			radius: parseInt(radius.value, 10)
 		});	
 
-七. 优化应用
+### 优化应用
 
 * SQL视图
 
