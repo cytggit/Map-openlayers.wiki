@@ -43,3 +43,7 @@ geoserver解决跨域问题：[戳这里](https://github.com/cytggit/something/w
 geoserver发布图层：[戳这里](https://github.com/cytggit/something/wiki/geoserver%E5%8F%91%E5%B8%83%E5%9B%BE%E5%B1%82)
 
 路径规划的应用：[戳这里](https://github.com/cytggit/something/wiki/%E8%B7%AF%E5%BE%84%E8%A7%84%E5%88%92%E7%9A%84%E5%BA%94%E7%94%A8)
+
+### 其他
+
+端口映射：[戳这里](https://github.com/cytggit/GD4Map/issues/1)
