@@ -68,21 +68,22 @@
 			})
 		});
 
-* WFS location（geoserver已经解决跨域问题时，用json）
-	var center_wfs = new ol.source.Vector({
-		format: new ol.format.GeoJSON(),
-		url: function(extent){
-			return 'http://localhost:8088/geoserver/wfs?service=WFS&' +
-              'version=1.1.0&request=GetFeature&typename=wanhuayuan:location_personal&' +
-              'outputFormat=application/json&srsname=EPSG:4326&' +
-              'bbox=' + extent.join(',') + ',EPSG:4326';
-		},
-		strategy: ol.loadingstrategy.bbox
-	});
-	var flagLayer = new ol.layer.Vector({
-		source: center_wfs,
-		style: center_style
-	});
+* WFS location（geoserver已经解决跨域问题时，用json）：
+
+		var center_wfs = new ol.source.Vector({
+			format: new ol.format.GeoJSON(),
+			url: function(extent){
+				return 'http://localhost:8088/geoserver/wfs?service=WFS&' +
+				'version=1.1.0&request=GetFeature&typename=wanhuayuan:location_personal&' +
+				'outputFormat=application/json&srsname=EPSG:4326&' +
+				'bbox=' + extent.join(',') + ',EPSG:4326';
+			},
+			strategy: ol.loadingstrategy.bbox
+		});
+		var flagLayer = new ol.layer.Vector({
+			source: center_wfs,
+			style: center_style
+		});
 
 * WFS heatmap（geoserver没有解决跨域问题时，用jsonp）：
 
