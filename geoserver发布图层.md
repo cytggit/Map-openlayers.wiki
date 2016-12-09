@@ -68,7 +68,7 @@
 			})
 		});
 
-* WFS location（geoserver已经解决跨域问题时，用json）：
+* WFS location（geoserver已经解决跨域问题时，用json） ajax实现：
 
 		var center_wfs = new ol.source.Vector({
 			format: new ol.format.GeoJSON(),
@@ -83,6 +83,26 @@
 		var flagLayer = new ol.layer.Vector({
 			source: center_wfs,
 			style: center_style
+		});
+
+* WFS location（geoserver已经解决跨域问题时，用json） fetch实现：
+
+		var center_wfs = new ol.source.Vector();
+		var featureRequest = new ol.format.WFS().writeGetFeature({
+			srsName: 'EPSG:4326',
+			featureNS: 'http://www.wanhuayuan.com',
+			featurePrefix: 'wanhuayuan',
+			featureTypes: ['location_personal'],
+			outputFormat: 'application/json'
+		});
+		fetch('http://192.168.1.148:8088/geoserver/wfs', {
+			method: 'POST',
+			body: new XMLSerializer().serializeToString(featureRequest)
+		}).then(function(response) {
+			return response.json();
+		}).then(function(json) {
+			var features = new ol.format.GeoJSON().readFeatures(json);
+			center_wfs.addFeatures(features);
 		});
 
 * WFS heatmap（geoserver没有解决跨域问题时，用jsonp）：
