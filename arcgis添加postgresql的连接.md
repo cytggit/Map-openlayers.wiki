@@ -1,0 +1,2 @@
+1、拷贝 C:\Program Files (x86)\PostgreSQL\9.3\bin下的libeay32.dll, libiconv-2.dll, libintl-8.dll, libpq.dll, and ssleay32.dll到C:\Program Files (x86)\ArcGIS\Desktop10.2\bin
+2、拷贝 C:\Program Files (x86)\ArcGIS\Desktop10.2\DatabaseSupport\PostgreSQL\9.2\Linux64下的st_geometry.so到/usr/pgsql-9.2/lib/postgresql
