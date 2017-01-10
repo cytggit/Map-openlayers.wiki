@@ -1,11 +1,11 @@
-### QGIS：SHAPE TO CSV
+### **QGIS：SHAPE TO CSV**
 
-* 文字编码转为**UTF-8**
+## 文字编码转为**UTF-8**
 
         1. 设置 → 数据源 → 数据源处理；
         2. 忽略shape文件编码声明 的勾去掉；
 
-* SHAPE TO CSV 
+## SHAPE TO CSV 
 
         1. 选中图层另存为；
         2. 格式：以逗号分隔的值；
@@ -15,9 +15,9 @@
         6. 其他默认，确定；
         注：目前point、polygon、Annotation采用此方法！
 
-* SHAPE TO PostgreSQL TO CSV
+## SHAPE TO PostgreSQL TO CSV
 
-*** SHAPE TO PostgreSQL
+### SHAPE TO PostgreSQL
 
         1. 数据库管理器；
         2. 连接数据库；
@@ -27,7 +27,7 @@
         6. 勾上几何字段；
         7. 确定；
 
-*** PostgreSQL TO CSV
+### PostgreSQL TO CSV
 
         1. 命令行操作；
         2. su postgres
