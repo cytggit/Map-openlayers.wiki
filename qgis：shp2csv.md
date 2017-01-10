@@ -13,3 +13,21 @@
         4. GEOMETRY：AS_WKT；
         5. WRITE_BOM：YES；
         6. 其他默认，确定；
+
+* SHAPE TO PostgreSQL
+
+        1. 数据库管理器；
+        2. 连接数据库；
+        3. 导入图层或文件；
+        4. 输入：shape文件；
+        5. 输出：选择模式和表格（新建表格）；
+        6. 勾上几何字段；
+        7. 确定；
+
+* PostgreSQL TO CSV
+
+        1. 命令行操作；
+        2. su postgres
+        3. psql -d mote_basemap
+        4. COPY (SELECT objectid,entity,layer,color,st_astext(geom) FROM "polyline_1222") TO '/home/postgres/pgdata/cadfiles/ttt.csv' WITH CSV header;
+        注：导出时选择需要的字段！
