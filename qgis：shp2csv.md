@@ -1,11 +1,11 @@
-### **QGIS：SHAPE TO CSV**
+# **QGIS：SHAPE TO CSV**
 
-## 文字编码转为**UTF-8**
+## 前提：文字编码转为**UTF-8**
 
         1. 设置 → 数据源 → 数据源处理；
         2. 忽略shape文件编码声明 的勾去掉；
 
-## SHAPE TO CSV 
+## 方法一：SHAPE TO CSV 
 
         1. 选中图层另存为；
         2. 格式：以逗号分隔的值；
@@ -15,7 +15,7 @@
         6. 其他默认，确定；
         注：目前point、polygon、Annotation采用此方法！
 
-## SHAPE TO PostgreSQL TO CSV
+## 方法二：SHAPE TO PostgreSQL TO CSV
 
 ### SHAPE TO PostgreSQL
 
@@ -33,4 +33,4 @@
         2. su postgres
         3. psql -d mote_basemap
         4. COPY (SELECT objectid,entity,layer,color,st_astext(geom) FROM "polyline_1222") TO '/home/postgres/pgdata/cadfiles/ttt.csv' WITH CSV header;
-        注：导出时选择需要的字段！
+        注：导出时选择需要的字段！目前polyline采用此方法！
