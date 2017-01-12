@@ -1,1 +1,21 @@
-利用data interoperability
+# CAD TO SHAPE
+
+工具：ARCGIS
+
+### CAD TO 地理数据库
+
+        1、添加数据，选择CAD
+        2、数据 → 导出，导出成gdb
+        或者
+        1、ArcToolbox → data interoperability → 快速导入
+        2、数据 → 导出，导出成gdb
+
+### 地理数据库 TO SHAPE
+  
+        1、在地理数据库中，根据属性（layer、entity等）选择并清理无用数据
+        2、数据 → 导出，导出成shape
+
+### SHAPE 检查几何
+
+        1、将上一步导出的shape加载进arcgis
+        2、ArcToolbox → 
