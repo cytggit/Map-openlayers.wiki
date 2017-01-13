@@ -27,6 +27,8 @@ linux下安装postgresql postgis：[戳这里](https://github.com/cytggit/someth
 
 linux下安装pgrouting：[戳这里](https://github.com/cytggit/something/wiki/linux%E4%B8%8B%E5%AE%89%E8%A3%85pgrouting)
 
+arcgis添加postgresql的连接：[戳这里](https://github.com/cytggit/something/wiki/arcgis%E6%B7%BB%E5%8A%A0postgresql%E7%9A%84%E8%BF%9E%E6%8E%A5)
+
 linux下的工具安装：[戳这里](https://github.com/cytggit/something/wiki/linux%E4%B8%8B%E7%9A%84%E5%B7%A5%E5%85%B7%E5%AE%89%E8%A3%85)
 
 ### 处理数据源
@@ -35,6 +37,7 @@ arcgis：cad2shp：[戳这里](https://github.com/cytggit/something/wiki/arcgis%
 
 qgis：shp2csv：[戳这里](https://github.com/cytggit/something/wiki/qgis%EF%BC%9Ashp2csv)
 
+postgresql存储数据：[戳这里](https://github.com/cytggit/something/wiki/postgresql%E5%AD%98%E5%82%A8%E6%95%B0%E6%8D%AE)
 
 ### webgis应用
 
