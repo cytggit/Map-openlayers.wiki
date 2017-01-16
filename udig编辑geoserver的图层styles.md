@@ -61,4 +61,5 @@ new layer → postgis → 填写host user password → 选择数据库 → list 
 
 ### 参考
 
-1、http://www.360doc.com/content/14/1204/13/7669533_430344032.shtml
+1、udig快速入门：http://live.osgeo.org/zh/quickstart/udig_quickstart.html
+2、udig的应用：http://www.360doc.com/content/14/1204/13/7669533_430344032.shtml
