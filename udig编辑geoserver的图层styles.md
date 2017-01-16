@@ -4,7 +4,11 @@ new layer → postgis → 填写host user password → 选择数据库 → list 
 
 ### 编辑styles
 
-选中图层 → change style...
+1、选中图层 → change style...
+
+2、编辑完成后 → export → 保存到本地
+
+3、修改文件中的UTF-8为GB2312
 
 * general 
 
