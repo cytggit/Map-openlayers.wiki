@@ -19,4 +19,6 @@
 
 4.    重启pgAdmin后插件项就会出现 
 
+
+参考：http://blog.csdn.net/st5173413161/article/details/6169192
       
