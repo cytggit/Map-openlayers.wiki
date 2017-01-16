@@ -41,6 +41,8 @@ postgresql存储数据：[戳这里](https://github.com/cytggit/something/wiki/p
 
 ### webgis应用
 
+udig编辑geoserver的图层styles：[戳这里](https://github.com/cytggit/something/wiki/udig%E7%BC%96%E8%BE%91geoserver%E7%9A%84%E5%9B%BE%E5%B1%82styles)
+
 geoserver解决跨域问题：[戳这里](https://github.com/cytggit/something/wiki/geoserver%E8%A7%A3%E5%86%B3%E8%B7%A8%E5%9F%9F%E9%97%AE%E9%A2%98)
 
 geoserver发布图层：[戳这里](https://github.com/cytggit/something/wiki/geoserver%E5%8F%91%E5%B8%83%E5%9B%BE%E5%B1%82)
