@@ -183,3 +183,11 @@ SQL如下（已经过调整和测试！）：
     COST 100;
     ALTER FUNCTION public.pgr_fromatob(character varying, double precision, double precision, double precision, double precision)
     OWNER TO postgres;
+
+GEOSERVER的SQL视图：
+
+    SELECT ST_MakeLine(route.geom) FROM (
+
+        SELECT geom FROM pgr_fromatob('ways', %x1%, %y1%, %x2%, %y2%
+
+    )as geom )AS route
