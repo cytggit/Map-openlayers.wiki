@@ -92,13 +92,13 @@
     end;    
     
 SQL如下（已经过调整和测试！）：
--- Function: public.pgr_fromatob(character varying, double precision, double precision, double precision, double precision)
+    -- Function: public.pgr_fromatob(character varying, double precision, double precision, double precision, double precision)
 
--- DROP FUNCTION public.pgr_fromatob(character varying, double precision, double precision, double precision, double precision);
+    -- DROP FUNCTION public.pgr_fromatob(character varying, double precision, double precision, double precision, double precision);
 
-CREATE OR REPLACE FUNCTION public.pgr_fromatob(tbl character varying, startx double precision, starty double precision, endx double precision, endy double precision)
-  RETURNS geometry AS
-$BODY$    
+    CREATE OR REPLACE FUNCTION public.pgr_fromatob(tbl character varying, startx double precision, starty double precision, endx double precision, endy double precision)
+    RETURNS geometry AS
+    $BODY$    
     declare    
         v_startLine geometry;--离起点最近的线    
         v_endLine geometry;--离终点最近的线    
@@ -178,7 +178,7 @@ $BODY$
             
     end;    
     $BODY$
-  LANGUAGE plpgsql VOLATILE
-  COST 100;
-ALTER FUNCTION public.pgr_fromatob(character varying, double precision, double precision, double precision, double precision)
-  OWNER TO postgres;
+    LANGUAGE plpgsql VOLATILE
+    COST 100;
+    ALTER FUNCTION public.pgr_fromatob(character varying, double precision, double precision, double precision, double precision)
+    OWNER TO postgres;
