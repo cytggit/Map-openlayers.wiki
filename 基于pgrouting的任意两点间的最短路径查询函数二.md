@@ -191,3 +191,5 @@ GEOSERVER的SQL视图：
         SELECT geom FROM pgr_fromatob('ways', %x1%, %y1%, %x2%, %y2%
 
     )as geom )AS route
+
+    正则表达式输入：^-?[\d.]+$
