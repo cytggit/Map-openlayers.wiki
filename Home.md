@@ -43,7 +43,7 @@ postgresql存储数据：[戳这里](https://github.com/cytggit/something/wiki/p
 
 udig编辑geoserver的图层styles：[戳这里](https://github.com/cytggit/something/wiki/udig%E7%BC%96%E8%BE%91geoserver%E7%9A%84%E5%9B%BE%E5%B1%82styles)
 
-基于geoserver的伪三维地图制作：[戳这里](https://github.com/cytggit/something/wiki/%E5%9F%BA%E4%BA%8Egeoserver%E7%9A%84%E4%BC%AA%E4%B8%89%E7%BB%B4%E5%9C%B0%E5%9B%BE%E5%88%B6%E4%BD%9C）
+基于geoserver的伪三维地图制作：[戳这里](https://github.com/cytggit/something/wiki/%E5%9F%BA%E4%BA%8Egeoserver%E7%9A%84%E4%BC%AA%E4%B8%89%E7%BB%B4%E5%9C%B0%E5%9B%BE%E5%88%B6%E4%BD%9C)
 
 geoserver解决跨域问题：[戳这里](https://github.com/cytggit/something/wiki/geoserver%E8%A7%A3%E5%86%B3%E8%B7%A8%E5%9F%9F%E9%97%AE%E9%A2%98)
 
