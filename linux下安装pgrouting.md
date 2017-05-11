@@ -19,6 +19,10 @@
 * 下载：[http://www.mpfr.org/](http://www.mpfr.org/)
 * 编译：./configure --with-gmp-include=/usr/local/include --with-gmp-lib=/usr/local/lib && make && make check && make install
 
+### mpc：
+* 下载：[http://www.multiprecision.org/index.php?prog=mpc](http://www.multiprecision.org/index.php?prog=mpc)
+* 编译：./configure && make && make install
+
 ## **安装cgal** 
 * 参考：[CGAL 4.9 - Manual](http://doc.cgal.org/latest/Manual/installation.html)
 * 下载：[https://github.com/CGAL/cgal/releases](https://github.com/CGAL/cgal/releases)
