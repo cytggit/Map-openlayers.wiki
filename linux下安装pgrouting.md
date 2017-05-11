@@ -2,12 +2,8 @@
 ## **安装Boost**
 * 下载：[http://www.boost.org/](http://www.boost.org/)
 * 解压：到/opt/下
-* 解决依赖关系： sudo apt-get install python-dev gccxml（如果还不全，就用apt-cache depends XXXXXXX查去）
-* 编译bjam：
-   #cd /opt/boost_1_47_0
-   #sudo ./bootstrap.sh
-   编译成功
-* 编译boost：sudo ./bjam
+* 解决依赖关系： yum install python gccxml gcc gcc-c++ （如果还不全，就用apt-cache depends XXXXXXX查去）
+* 编译bjam：cd /opt/boost_1_47_0 && sudo ./bootstrap.sh && ./b2 && ./b2 install
 * update动态链接库： sudo ldconfig
 
 ## **安装m4、GMP、mfpr**
