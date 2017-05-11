@@ -16,7 +16,7 @@ service postgresql-9.6 restart
 
 远程访问：
 
-setup打开5432的tcp
+setup打开5432的tcp（默认5432，可以不执行）
 
 service iptables restart
 
@@ -33,6 +33,7 @@ host    all    all    0.0.0.0/0    md5
 vi /var/lib/pgsql/9.6/data/postgresql.conf
 
 将该文件中的listen_addresses项值设定为“*”，在9.0 Windows版中，该项配置已经是“*”无需修改。
+port取消注释。
 
 service postgresql-9.6 restart
 
