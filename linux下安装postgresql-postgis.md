@@ -42,7 +42,7 @@ ALTER USER postgres WITH PASSWORD 'postgres';
 
 service postgresql-9.6 restart
 
-* 初始化数据库
+* 创建数据库&添加扩展
 
 su postgres
 
