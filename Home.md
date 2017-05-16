@@ -29,6 +29,8 @@ linux下安装postgresql postgis：[戳这里](https://github.com/cytggit/someth
 
 linux下安装pgrouting：[戳这里](https://github.com/cytggit/something/wiki/linux%E4%B8%8B%E5%AE%89%E8%A3%85pgrouting)
 
+安装geoserver：[戳这里](https://github.com/cytggit/Map-openlayers/wiki/geoserver%E5%AE%89%E8%A3%85)
+
 arcgis添加postgresql的连接：[戳这里](https://github.com/cytggit/something/wiki/arcgis%E6%B7%BB%E5%8A%A0postgresql%E7%9A%84%E8%BF%9E%E6%8E%A5)
 
 linux下的工具安装：[戳这里](https://github.com/cytggit/something/wiki/linux%E4%B8%8B%E7%9A%84%E5%B7%A5%E5%85%B7%E5%AE%89%E8%A3%85)
