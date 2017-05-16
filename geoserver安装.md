@@ -4,19 +4,19 @@
 
 ### linux下安装
 
-* 安装jdk
+* 安装jdk(注意版本，服务器上为1.8)
 
-* 安装Tomcat
+* 安装Tomcat（Tomcat7）
 
 1. 下载：http://tomcat.apache.org/download-70.cgi
 
 2. 解压到linux上：/opt/
 
-3. 启动Tomcat：cd /opt/tomcat/bin && ./startup.sh && service iptables save && service iptables restart
+3. 启动Tomcat：cd /opt/java/tomcat7/bin && ./startup.sh && service iptables save && service iptables restart
 
 4. 修改/etc/profile增加Tomcat环境变量:
 
-        TOMCAT_HOME=/opt/tomcat/ 
+        TOMCAT_HOME=/opt/java/tomcat7/ 
         CLASSPATH=$CLASSPATH:$TOMCAT_HOME/server/lib  
         PATH=$TOMCAT_HOME/bin:$PATH  
         export TOMCAT_HOME CLASSPATH PATH 
@@ -24,9 +24,9 @@
 
 * 安装geoserver
 
-1. 将war包放到tomcat/webapps目录下
+1. 将war包放到tomcat7/webapps目录下
 
-2. 在 tomcat/bin/Catalina.sh文件中找到
+2. 在 tomcat7/bin/Catalina.sh文件中找到
 
   -Djava.security.manager \
 
