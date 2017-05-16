@@ -1,12 +1,7 @@
-### 安装GeoServer
-
-* 安装参考网上资料
-
-* geoserver解决跨域问题：[戳这里](https://github.com/cytggit/something/wiki/geoserver%E8%A7%A3%E5%86%B3%E8%B7%A8%E5%9F%9F%E9%97%AE%E9%A2%98)
 
 ### 登录GeoServer
 
-* 在菜单中选择 GeoServer 2.8.2 ‣ Start GeoServer
+* 在菜单中选择 GeoServer 2.8.2 ‣ Start GeoServer（linux：   ）
 * 访问位于[_戳这里_](http://localhost:8088/geoserver/web/)的系统界面
 * 开启 GeoServer 界面后，使用用户名“admin”和密码“geoserver”登录，管理界面将会显示
 
