@@ -4,7 +4,9 @@
 
 * 安装：cd redis-3.2.8 && make
 
-* 启动：cd src && ./redis-server redis.conf
+* 启动服务：cd src && ./redis-server redis.conf
+
+* 启动客户端：cd src && ./redis-cli
 
 * 配置redis.conf：参考（http://www.runoob.com/redis/redis-conf.html）
 
