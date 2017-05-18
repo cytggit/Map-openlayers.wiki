@@ -49,11 +49,12 @@
     type(key)：返回值的类型
     keys(pattern)：返回满足给定pattern的所有key
     randomkey：随机返回key空间的一个
-    keyrename(oldname, newname)：重命名key
+    rename(oldname, newname)：重命名key
     dbsize：返回当前数据库中key的数目
-    expire：设定一个key的活动时间（s）
-    ttl：获得一个key的活动时间
-    select(index)：按索引查询
+    expire confirm 100：设置confirm这个key100秒过期
+    ttl(key)：获得一个key的活动时间
+    persist confirm：移除confirm这个key的过期时间
+    select(index)：按索引切换数据库0-15
     move(key, dbindex)：移动当前数据库中的key到dbindex数据库
     flushdb：删除当前选择数据库中的所有key
     flushall：删除所有数据库中的所有key
