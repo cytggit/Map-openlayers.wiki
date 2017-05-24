@@ -1,4 +1,4 @@
-#  **linux下安装pgrouting**
+#  **linux下安装pgrouting**   方法1
 ## **安装Boost**
 * 下载：[http://www.boost.org/](http://www.boost.org/)
 * 解压：到/opt/下
@@ -42,3 +42,9 @@
 * 编译：mkdir build && cd build && cmake  .. && make && sudo make install
 * 生成的libpgrouting-2.3.so放入/usr/pgsql-9.4/lib/，sql放入/usr/pgsql-9.4/share/extension
 
+#  **linux下安装pgrouting**   方法2
+## **安装方法1的依赖库**
+## **直接安装**
+* yum install pgrouting94
+* su postgres
+* psql -d testdb -U postgres -W -f /usr/pgsql-9.4/share/contrib/pgrouting-2.0/pgrouting.sql
