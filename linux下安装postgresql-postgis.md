@@ -48,14 +48,16 @@ su postgres
 
 createdb testdb
 
-psql -d testdb -U postgres -W -f /usr/pgsql-9.3/share/contrib/postgis-2.1/postgis.sql
+// psql -d testdb -U postgres -W -f /usr/pgsql-9.3/share/contrib/postgis-2.1/postgis.sql
 
-psql -d testdb -U postgres -W -f /usr/pgsql-9.3/share/contrib/postgis-2.1/spatial_ref_sys.sql
+// psql -d testdb -U postgres -W -f /usr/pgsql-9.3/share/contrib/postgis-2.1/spatial_ref_sys.sql
 
-psql -d testdb -U postgres -W -f /usr/pgsql-9.3/share/contrib/postgis-2.1/postgis_comments.sql
+// psql -d testdb -U postgres -W -f /usr/pgsql-9.3/share/contrib/postgis-2.1/postgis_comments.sql
 
 psql -d testdb -U postgres
 
 create extension hstore；
+
+create extension postgis；
 
 \q & exit
