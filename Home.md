@@ -57,6 +57,8 @@ geoserver发布图层：[戳这里](https://github.com/cytggit/something/wiki/ge
 
 路径规划的应用：[戳这里](https://github.com/cytggit/something/wiki/%E8%B7%AF%E5%BE%84%E8%A7%84%E5%88%92%E7%9A%84%E5%BA%94%E7%94%A8)
 
+电子围栏预警:[戳这里](https://github.com/cytggit/Map-openlayers/wiki/%E7%94%B5%E5%AD%90%E5%9B%B4%E6%A0%8F%E9%A2%84%E8%AD%A6)
+
 ### 其他
 
 端口映射：[戳这里](https://github.com/cytggit/GD4Map/issues/1)
