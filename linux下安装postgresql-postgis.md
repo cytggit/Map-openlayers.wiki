@@ -61,3 +61,23 @@ create extension hstore；
 create extension postgis；
 
 \q & exit
+
+* 误删lock文件
+
+一般解决办法：
+
+1） 
+
+psql -h 127.0.0.1
+
+2） 
+
+pg_ctl stop -m fast -D $PGDATA
+
+pg_ctl start -D $PGDATA
+
+报错解决： 
+
+FATAL:  could not open lock file "/tmp/.s.PGSQL.5432.lock": Permission denied
+
+可能是lock文件默认在/tmp下，但是tmp没有访问权限，更改lock文件的生成路径（postgresql.conf）
