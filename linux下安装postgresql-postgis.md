@@ -81,3 +81,16 @@ pg_ctl start -D $PGDATA
 FATAL:  could not open lock file "/tmp/.s.PGSQL.5432.lock": Permission denied
 
 可能是lock文件默认在/tmp下，但是tmp没有访问权限，更改lock文件的生成路径（postgresql.conf）
+
+
+* 数据库备份和还原（命令）
+
+备份：
+
+pg_dump --host 114.215.83.3 --port 5432 --username "postgres" --role "postgres"  --format tar --blobs --section pre-data --section data --section post-data --encoding UTF8 --inserts --column-inserts --verbose --file './moteDB20170720.backup' 'mote_basemap'
+
+还原：
+
+pg_restore ...
+
+
