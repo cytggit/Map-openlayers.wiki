@@ -59,6 +59,8 @@ geoserver发布图层：[戳这里](https://github.com/cytggit/something/wiki/ge
 
 电子围栏预警：[戳这里](https://github.com/cytggit/Map-openlayers/wiki/%E7%94%B5%E5%AD%90%E5%9B%B4%E6%A0%8F%E9%A2%84%E8%AD%A6)
 
+判断点是否在多边形内部(js)：[戳这里](https://github.com/cytggit/Map-openlayers/wiki/%E5%88%A4%E6%96%AD%E7%82%B9%E6%98%AF%E5%90%A6%E5%9C%A8%E5%A4%9A%E8%BE%B9%E5%BD%A2%E5%86%85%E9%83%A8--%E5%B0%84%E7%BA%BF%E6%B3%95%E5%AE%9E%E7%8E%B0-%EF%BC%88js%EF%BC%89)
+
 ### 其他
 
 端口映射：[戳这里](https://github.com/cytggit/GD4Map/issues/1)
