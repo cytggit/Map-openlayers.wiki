@@ -46,6 +46,15 @@
 
 3. 重启Tomcat
 
+### linux下移植
+
+* 会遇到在多个服务器上部署相同的geoserver问题，一个个的分别部署很费时间。
+
+* 这时，只需把同版本的geoserver.war放入tomcat的webapp下。
+
+* 部署完一台服务器后，把geoserver/data/workspaces下各文件夹拷进新的服务器。
+
+
 ### geoserver解决跨域问题
 
 [戳这里](https://github.com/cytggit/something/wiki/geoserver%E8%A7%A3%E5%86%B3%E8%B7%A8%E5%9F%9F%E9%97%AE%E9%A2%98)
