@@ -4,7 +4,14 @@ yum install https://download.postgresql.org/pub/repos/yum/9.6/redhat/rhel-6-x86_
 
 yum install postgresql96-server postgresql96-contrib postgresql96  postgresql96-libs  postgresql96-devel postgis2_96
 
- 
+或者：
+
+  （rpm -Uvh http://yum.postgresql.org/9.4/redhat/rhel-7-x86_64/pgdg-centos94-9.4-1.noarch.rpm）
+
+  （yum update）
+
+  （yum install postgresql94-server postgresql94-contrib ）
+  
 * 初始化：
 
 service postgresql-9.6 initdb
@@ -13,11 +20,29 @@ chkconfig postgresql-9.6 on service postgresql-9.6 start
 
 service postgresql-9.6 restart
 
+或者：
+
+  （systemctl enable postgresql-9.4）
+
+  （/usr/pgsql-9.4/bin/postgresql94-setup initdb （service postgresql initdb）
+
+  （systemctl start postgresql-9.4）
+
+
 * 远程访问：
 
 setup打开5432的tcp（默认5432，可以不执行）
 
 service iptables restart
+
+或者：
+
+  （firewall-cmd --permanent --add-port=5432/tcp）
+
+  （firewall-cmd --permanent --add-port=80/tcp）
+
+  （firewall-cmd --reload ）
+
 
 vi /var/lib/pgsql/9.6/data/pg_hba.conf
 
@@ -30,7 +55,7 @@ vi /var/lib/pgsql/9.6/data/postgresql.conf
 将该文件中的listen_addresses项值设定为“*”，在9.0 Windows版中，该项配置已经是“*”无需修改。
 port取消注释。
 
-service postgresql-9.6 restart
+service postgresql-9.6 restart  （systemctl restart postgresql-9.4 ）
 
 * 修改初始密码
 
