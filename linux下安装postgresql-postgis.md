@@ -118,4 +118,8 @@ pg_dump --host 114.215.83.3 --port 5432 --username "postgres" --role "postgres" 
 
 pg_restore ...
 
+* 忘记用户密码
+
+修改pg_hba.conf中的MD5为trust，重启postgresql，无密码登录后修改新密码，再把pg_hba.conf的MD5改回来
+
 
