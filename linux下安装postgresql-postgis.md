@@ -1,8 +1,8 @@
 * 安装：
 
-yum install https://download.postgresql.org/pub/repos/yum/9.6/redhat/rhel-6-x86_64/pgdg-centos96-9.6-3.noarch.rpm
+rpm -i http://yum.postgresql.org/9.2/redhat/rhel-6-x86_64/pgdg-redhat92-9.2-7.noarch.rpm
 
-yum install postgresql96-server postgresql96-contrib postgresql96  postgresql96-libs  postgresql96-devel postgis2_96
+yum install postgresql92-server postgresql92-contrib postgresql92  postgresql92-libs  postgresql92-devel postgis2_92
 
 或者：
 
@@ -14,11 +14,11 @@ yum install postgresql96-server postgresql96-contrib postgresql96  postgresql96-
   
 * 初始化：
 
-service postgresql-9.6 initdb
+service postgresql-9.2 initdb
 
-chkconfig postgresql-9.6 on service postgresql-9.6 start
+chkconfig postgresql-9.2 on service postgresql-9.2 start
 
-service postgresql-9.6 restart
+service postgresql-9.2 restart
 
 或者：
 
@@ -46,18 +46,18 @@ service iptables restart
           （systemctl stop firewalld.service   关闭firewalld防火墙）
 
 
-vi /var/lib/pgsql/9.6/data/pg_hba.conf
+vi /var/lib/pgsql/9.2/data/pg_hba.conf
 
 在该配置文件的host all all 127.0.0.1/32 md5行下添加以下配置，或者直接将这一行修改为以下配置
 
 host    all    all    0.0.0.0/0    md5
 
-vi /var/lib/pgsql/9.6/data/postgresql.conf
+vi /var/lib/pgsql/9.2/data/postgresql.conf
 
 将该文件中的listen_addresses项值设定为“*”，在9.0 Windows版中，该项配置已经是“*”无需修改。
 port取消注释。
 
-service postgresql-9.6 restart  （systemctl restart postgresql-9.4 ）
+service postgresql-9.2 restart  （systemctl restart postgresql-9.4 ）
 
 * 修改初始密码
 
@@ -67,7 +67,7 @@ ALTER USER postgres WITH PASSWORD 'postgres';
 
 退出命令：\q
 
-service postgresql-9.6 restart
+service postgresql-9.2 restart
 
 * 创建数据库&添加扩展
 
@@ -114,7 +114,7 @@ FATAL:  could not open lock file "/tmp/.s.PGSQL.5432.lock": Permission denied
 
 备份：
 
-pg_dump --host 114.215.83.3 --port 5432 --username "postgres" --role "postgres"  --format tar --blobs --section pre-data --section data --section post-data --encoding UTF8 --inserts --column-inserts --verbose --file './moteDB20170720.backup' 'mote_basemap'
+pg_dump --host ip --port 5432 --username "postgres" --role "postgres"  --format tar --blobs --section pre-data --section data --section post-data --encoding UTF8 --inserts --column-inserts --verbose --file './moteDB20170720.backup' 'mote_basemap'
 
 还原：
 
