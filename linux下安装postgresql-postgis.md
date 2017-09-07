@@ -29,7 +29,7 @@ service postgresql-9.6 restart
   （systemctl start postgresql-9.4）
 
 
-* 远程访问：
+* 远程访问（防火墙设置）：
 
 setup打开5432的tcp（默认5432，可以不执行）
 
@@ -42,6 +42,8 @@ service iptables restart
   （firewall-cmd --permanent --add-port=80/tcp）
 
   （firewall-cmd --reload ）
+
+          （systemctl stop firewalld.service   关闭firewalld防火墙）
 
 
 vi /var/lib/pgsql/9.6/data/pg_hba.conf
