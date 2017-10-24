@@ -2,6 +2,52 @@
 
 Viewer类是cesium的核心类，是地图可视化展示的主窗口，cesium程序应用的切入口，扮演必不可少的核心角色。
 
+### Viewer方法介绍
+
+* destroy()
+
+   移除viewer   viewer.destroy();
+
+* isDestroyed() → Boolean	
+
+   是否移除了viewer的flag     alert(viewer.isDestroyed());
+
+   Returns: true if the object has been destroyed, false otherwise.
+	
+* extend(mixin, options) 
+
+   扩展插件
+
+* flyTo(target, options) → Promise.<Boolean>	
+
+   通过动画方式转移到某个位置
+
+        target 	Entity | Array.<Entity> | EntityCollection | DataSource | ImageryLayer | Promise.<(Entity|Array.<Entity>|EntityCollection|DataSource|ImageryLayer)> 	The entity, array of entities, entity collection, data source or imagery layer to view. You can also pass a promise that resolves to one of the previously mentioned types.
+        options 	Object 	optional Object with the following properties:
+                duration 	Number 	3.0 	optional The duration of the flight in seconds.  飞行的时间以秒为单位。
+                maximumHeight 	Number 		optional The maximum height at the peak of the flight.   最大峰值的高度飞行。
+                offset 	HeadingPitchRange 	optional The offset from the target in the local east-north-up reference frame centered at the target   偏移量从目标在当地east-north-up参考系为中心的目标。
+
+* zoomTo(target, offset) → Promise.<Boolean>
+
+   直接转移到某个位置
+
+        target 	Entity | Array.<Entity> | EntityCollection | DataSource | ImageryLayer | Promise.<(Entity|Array.<Entity>|EntityCollection|DataSource|ImageryLayer)> 	The entity, array of entities, entity collection, data source or imagery layer to view. You can also pass a promise that resolves to one of the previously mentioned types.
+        offset 	HeadingPitchRange 	optional The offset from the center of the entity in the local east-north-up reference frame.
+ 
+* forceResize()	
+
+   不知道
+	
+* resize()
+
+   useDefaultRenderLoop为true时自动调用本函数
+
+* render()
+
+   useDefaultRenderLoop为true时自动渲染场景   用在刷新时？？？
+
+
 ### Viewer对象创建以及参数解析
 
 new Cesium.Viewer(container, options);
@@ -93,6 +139,5 @@ new Cesium.Viewer(container, options);
    39、projectionPicker:true,//控制投影。默认false
 
    
-   
-   
+
    
