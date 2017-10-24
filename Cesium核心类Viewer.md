@@ -1,0 +1,98 @@
+### 简介
+
+Viewer类是cesium的核心类，是地图可视化展示的主窗口，cesium程序应用的切入口，扮演必不可少的核心角色。
+
+### Viewer对象创建以及参数解析
+
+new Cesium.Viewer(container, options);
+
+* container：
+
+   type：Element |String 
+
+   描述：一般是地图主窗口div的ID
+
+* options：[API Reference](https://cesiumjs.org/Cesium/Build/Documentation/Viewer.html?classFilter=viewer)（**加粗**是常用参数）
+
+   1、**animation**: false,//控制视图动画的播放(左下角)。 默认true
+
+   2、**baseLayerPicker**: false,//控制底图和投影选择。默认true
+
+   3、fullscreenButton: false,//控制全屏。默认true
+
+   4、vrButton: true,//控制VR（双屏）模式。默认false
+
+   5、geocoder: false,//位置搜索框。默认true
+
+   6、homeButton: false,	//控制viewer回到初始状态（比例尺和中心点）。默认true
+
+   7、infoBox: true,//点击要素之后显示的信息（气泡窗口）。默认true
+
+   8、sceneModePicker: true,//控制2D,3D,2.5D。默认true
+
+   9、selectionIndicator:true,//选中地图要素的标识控件。默认true
+
+   10、timeline:false,//指示当前时间，并允许用户跳转到特定时间。 。默认true
+
+   11、navigationHelpButton:false,//帮助按钮(mouse or touch如何拖拽)。默认true
+
+   12、navigationInstructionsInitiallyVisible: false,	//帮助按钮相关，不懂！！！
+
+   13、scene3DOnly: true,//3D,true时sceneModePicker为false。默认false
+
+   14、clockViewModel://控制时间的模型
+
+   15、selectedImageryProviderViewModel://不解释
+
+   16、imageryProviderViewModels: /*设置自己的地图服务-影像图*/,//设置地图切换控件绑定底图数据源，跟baseLayerPicker属性设置true配合使用
+
+   17、selectedTerrainProviderViewModel://不解释
+
+   18、terrainProviderViewModels:/*设置自己的地图服务-地形图*/,//设置地图切换控件绑定底图数据源，跟baseLayerPicker属性设置true配合使用
+
+   19、imageryProvider://不解释
+
+   20、terrainProvider://不解释
+
+   21、skyBox://天空（星星）的渲染，3D时有效
+
+   22、skyAtmosphere://地球周围的光芒，3D时有效
+
+   23、fullscreenElement: 'cesiumContainer',//全屏时被放进全屏的页面元素，fullscreenButton为true时有效。默认document.body
+
+   24、useDefaultRenderLoop:true,//控制渲染循环，false的时候不出图。默认true
+
+   25、targetFrameRate://不懂！！！
+
+   26、showRenderLoopErrors://渲染循环发生错误时提示error
+
+   27、automaticallyTrackDataSourceClocks://不懂！！！
+
+   28、contextOptions://上下文和WebGL创建属性对应options传递给Scene。不懂！！！
+
+   29、sceneMode: Cesium.SceneMode.SCENE2D,//控制默认3D模式，可设置默认为2D\3D\2.5D模式
+
+   30、mapProjection://地图投影，2D、哥伦布视图有效
+
+   31、globe://地球渲染，
+
+   32、orderIndependentTranslucency://不懂！！！如果配置支持则使用独立的半透明
+
+   33、creditContainer: 'map',//底部信息展示的窗口，没有指定的话，默认在控件本身的底部
+
+   34、dataSources://
+
+   35、terrainExaggeration:1.0,//用来夸大地形的标量。
+
+   36、shadows: true,//是否投下阴影。没试出来效果
+
+   37、terrainShadows://确定地形或接收来自太阳的阴影。
+
+   38、mapMode2D:Cesium.MapMode2D.ROTATE,//控制地图缩放和旋转，默认可滚动缩放，不可旋转。2D时有效
+
+   39、projectionPicker:true,//控制投影。默认false
+
+   
+   
+   
+   
