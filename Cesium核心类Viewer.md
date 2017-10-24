@@ -30,13 +30,13 @@ new Cesium.Viewer(container, options);
 
    8、sceneModePicker: true,//控制2D,3D,2.5D。默认true
 
-   9、selectionIndicator:true,//选中地图要素的标识控件。默认true
+   9、**selectionIndicator**:true,//控制是否显示选中地图要素标识控件。默认true
 
    10、**timeline**:false,//控制是否显示时间轴控件。指示当前时间，并允许用户跳转到特定时间。默认true
 
-   11、navigationHelpButton:false,//帮助按钮(mouse or touch如何拖拽)。默认true
+   11、navigationHelpButton:false,//控制是否显示帮助按钮(mouse or touch如何拖拽)。默认true
 
-   12、navigationInstructionsInitiallyVisible: false,	//帮助按钮相关，不懂！！！
+   12、navigationInstructionsInitiallyVisible: false,//帮助按钮相关，不懂！！！
 
    13、scene3DOnly: true,//3D,true时sceneModePicker为false。默认false
 
@@ -44,11 +44,11 @@ new Cesium.Viewer(container, options);
 
    15、selectedImageryProviderViewModel://不解释
 
-   16、imageryProviderViewModels: /*设置自己的地图服务-影像图*/,//设置地图切换控件绑定底图数据源，跟baseLayerPicker属性设置true配合使用
+   16、imageryProviderViewModels: /*设置自己的地图服务-影像图*/,//设置地图切换控件绑定底图数据源，跟baseLayerPicker属性设置true配合使用。这里的imagerProviderViewModels参数要是不设置的话，默认会自动创建一组在线地图底图服务的数据源，假如想要配置一些自己服务器发布的地图服务的话，应该自己设置一组地图服务数据源来替换。
 
    17、selectedTerrainProviderViewModel://不解释
 
-   18、terrainProviderViewModels:/*设置自己的地图服务-地形图*/,//设置地图切换控件绑定底图数据源，跟baseLayerPicker属性设置true配合使用
+   18、terrainProviderViewModels:/*设置自己的地图服务-地形图*/,//设置地图切换控件绑定底图数据源，跟baseLayerPicker属性设置true配合使用。这里的terrainProviderViewModels参数要是不设置的话，默认会自动创建一组在线地形图服务的数据源，假如想要配置一些自己服务器发布的地形图服务的话，应该自己设置一组地形图数据源来替换；
 
    19、imageryProvider://不解释
 
@@ -70,7 +70,7 @@ new Cesium.Viewer(container, options);
 
    28、contextOptions://上下文和WebGL创建属性对应options传递给Scene。不懂！！！
 
-   29、sceneMode: Cesium.SceneMode.SCENE2D,//控制默认3D模式，可设置默认为2D\3D\2.5D模式
+   29、**sceneMode**: Cesium.SceneMode.SCENE2D,//控制默认3D模式，可设置默认为2D\3D\2.5D模式
 
    30、mapProjection://地图投影，2D、哥伦布视图有效
 
@@ -78,7 +78,7 @@ new Cesium.Viewer(container, options);
 
    32、orderIndependentTranslucency://不懂！！！如果配置支持则使用独立的半透明
 
-   33、creditContainer: 'map',//底部信息展示的窗口，没有指定的话，默认在控件本身的底部
+   33、**creditContainer**: 'map',//底部信息展示的窗口，没有指定的话，默认在控件本身的底部
 
    34、dataSources://
 
