@@ -43,7 +43,7 @@ qgis：shp2csv：[戳这里](https://github.com/cytggit/something/wiki/qgis%EF%B
 
 postgresql存储数据：[戳这里](https://github.com/cytggit/something/wiki/postgresql%E5%AD%98%E5%82%A8%E6%95%B0%E6%8D%AE)
 
-### webgis应用（openlayers）
+### WEBGIS应用（二维openlayers）
 
 udig编辑geoserver的图层styles：[戳这里](https://github.com/cytggit/something/wiki/udig%E7%BC%96%E8%BE%91geoserver%E7%9A%84%E5%9B%BE%E5%B1%82styles)
 
@@ -61,7 +61,7 @@ geoserver发布图层：[戳这里](https://github.com/cytggit/something/wiki/ge
 
 判断点是否在多边形内部(js)：[戳这里](https://github.com/cytggit/Map-openlayers/wiki/%E5%88%A4%E6%96%AD%E7%82%B9%E6%98%AF%E5%90%A6%E5%9C%A8%E5%A4%9A%E8%BE%B9%E5%BD%A2%E5%86%85%E9%83%A8--%E5%B0%84%E7%BA%BF%E6%B3%95%E5%AE%9E%E7%8E%B0-%EF%BC%88js%EF%BC%89)
 
-### webgis应用（openlayers）
+### WEBGIS应用（三维Cesium）
 
 Cesium介绍：[戳这里](https://github.com/cytggit/Map-openlayers/wiki/Cesium%E4%BB%8B%E7%BB%8D)
 
