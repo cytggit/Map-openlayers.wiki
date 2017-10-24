@@ -65,6 +65,8 @@ geoserver发布图层：[戳这里](https://github.com/cytggit/something/wiki/ge
 
 Cesium介绍：[戳这里](https://github.com/cytggit/Map-openlayers/wiki/Cesium%E4%BB%8B%E7%BB%8D)
 
+Cesium核心类Viewer：[戳这里](https://github.com/cytggit/Map-openlayers/wiki/Cesium%E6%A0%B8%E5%BF%83%E7%B1%BBViewer)
+
 ### 其他
 
 端口映射：[戳这里](https://github.com/cytggit/GD4Map/issues/1)
