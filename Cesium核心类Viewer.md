@@ -14,25 +14,25 @@ new Cesium.Viewer(container, options);
 
 * options：[API Reference](https://cesiumjs.org/Cesium/Build/Documentation/Viewer.html?classFilter=viewer)（**加粗**是常用参数）
 
-   1、**animation**: false,//控制视图动画的播放(左下角)。 默认true
+   1、**animation**: false,//控制是否显示视图动画控件(左下角)。 默认true
 
-   2、**baseLayerPicker**: false,//控制底图和投影选择。默认true
+   2、**baseLayerPicker**: false,//控制是否显示底图切换控件。底图和投影选择。默认true
 
-   3、fullscreenButton: false,//控制全屏。默认true
+   3、**fullscreenButton**: false,//控制是否显示全屏控件。默认true
 
-   4、vrButton: true,//控制VR（双屏）模式。默认false
+   4、**vrButton**: true,//控制是否显示VR（双屏）模式控件。默认false
 
-   5、geocoder: false,//位置搜索框。默认true
+   5、**geocoder**: false,//控制是否显示地名查找控件。默认true
 
-   6、homeButton: false,	//控制viewer回到初始状态（比例尺和中心点）。默认true
+   6、**homeButton**: false,//控制是否显示主页控件。控制viewer回到初始状态（比例尺和中心点）。默认true
 
-   7、infoBox: true,//点击要素之后显示的信息（气泡窗口）。默认true
+   7、**infoBox**: true,//控制是否显示cesium默认气泡窗口控件。点击要素之后显示的信息（气泡窗口）。默认true
 
    8、sceneModePicker: true,//控制2D,3D,2.5D。默认true
 
    9、selectionIndicator:true,//选中地图要素的标识控件。默认true
 
-   10、timeline:false,//指示当前时间，并允许用户跳转到特定时间。 。默认true
+   10、**timeline**:false,//控制是否显示时间轴控件。指示当前时间，并允许用户跳转到特定时间。默认true
 
    11、navigationHelpButton:false,//帮助按钮(mouse or touch如何拖拽)。默认true
 
