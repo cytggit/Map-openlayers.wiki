@@ -108,11 +108,11 @@ new Cesium.Viewer(container, options);
 
    24、useDefaultRenderLoop:true,//控制渲染循环，false的时候不出图。默认true
 
-   25、targetFrameRate://不懂！！！
+   25、targetFrameRate://使用默认render loop时的帧率  //不懂！！！
 
    26、showRenderLoopErrors://渲染循环发生错误时提示error
 
-   27、automaticallyTrackDataSourceClocks://不懂！！！
+   27、automaticallyTrackDataSourceClocks://自动追踪最近添加的数据源的时钟设置  不懂！！！
 
    28、contextOptions://上下文和WebGL创建属性对应options传递给Scene。不懂！！！
 
@@ -126,7 +126,7 @@ new Cesium.Viewer(container, options);
 
    33、**creditContainer**: 'map',//底部信息展示的窗口，没有指定的话，默认在控件本身的底部
 
-   34、dataSources://
+   34、dataSources://需要进行可视化的数据源的集合  
 
    35、terrainExaggeration:1.0,//用来夸大地形的标量。
 
