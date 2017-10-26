@@ -25,9 +25,10 @@ Cesium是国外一个基于JavaScript编写的使用WebGL的地图引擎。Cesiu
 
 ### Hello world!
 
-        1、下载［Cesium］（）；
+        1、下载［Cesium］（https://github.com/AnalyticalGraphicsInc/cesium/releases）；
         2、设置web服务器，自行设置、或者使用Node.js（本人使用Apache，把下载的文件放进根目录下）；
-        3、运行HelloWorld.html；
+        3、build:可以eclipse打开，再build；
+        4、运行HelloWorld.html；
                 （1）引入cesium.js
                 （2）引入widgets.css。
                 （3）创建一个DIV，用来作为三维地球的容器。
