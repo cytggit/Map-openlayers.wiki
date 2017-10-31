@@ -50,6 +50,41 @@ Primitive由两个重要部分组成：几何图形实例、外观，一个Primi
     PolylineMaterialAppearance 	支持使用材质来着色多段线
     PolylineColorAppearance 	使用每顶点或者每片段（per-vertex or per-segment ）的颜色来着色多段线
 
+* Geometry与Appearance的兼容性
+
+不是所有外观和所有几何图形可以搭配使用，例如EllipsoidSurfaceAppearance与WallGeometry就不能搭配，原因是后者是垂直于地表的。
+
+即使外观与几何图形兼容，它们还必须有匹配的顶点格式（vertex formats）—— 即几何图形必须具有外观可以作为输入的数据格式，在创建Geometry时可以提供VertexFormat。
+
+为了简便，可以让Geometry计算所有顶点属性（vertex attributes），以使之适用于任何外观，但这样做效率较差：
+
+    var geometry = new Cesium.RectangleGeometry( {  
+        vertexFormat : Cesium.VertexFormat.ALL  
+    } );  
+
+而如果我们使用外观EllipsoidSurfaceAppearance，其实只需要知道位置： 
+
+    var geometry = new Ceisum.RectangleGeometry( {  
+        vertexFormat : Ceisum.VertexFormat.POSITION_ONLY  
+    } );  
+
+大部分外观具有vertexFormat属性或者VERTEX_FORMAT 静态常量，创建形状时只需要使用这些顶点格式即可：
+
+    var geometry = new Ceisum.RectangleGeometry( {  
+        vertexFormat : Ceisum.EllipsoidSurfaceAppearance.VERTEX_FORMAT  
+    } );  
+       
+    var geometry2 = new Ceisum.RectangleGeometry( {  
+        vertexFormat : Ceisum.PerInstanceColorAppearance.VERTEX_FORMAT  
+    } );  
+       
+    var appearance = new Ceisum.MaterialAppearance();  
+    var geometry3 = new Ceisum.RectangleGeometry( {  
+        vertexFormat : appearance.vertexFormat  
+    } );  
+
+此外，两个形状必须具有匹配的vertexFormat，才能被合并到一个Primitive中。
+
 ### 基础例子
 
 * 方法一：我们可以通过Primitive API来操控几何图形及其外观，或者绘制各种特殊的形状。需要先得到Scene对象，然后在其上添加Primitive对象：
@@ -244,3 +279,27 @@ Primitive由两个重要部分组成：几何图形实例、外观，一个Primi
             alpha : 1.0  
         } ) );  
     }, 2000 );  
+
+### 外观例子
+
+ 外观定义了需要在GPU上执行的完整的GLSL顶点、片段着色器，通常不需要修改这一部分，除非需要定义自己的外观。
+
+外观还定义了完整的render state，用于在绘制Primitive时控制GPU的状态，可以直接或者通过高层API来定义render state：
+
+    //下面的外观可用于定义一个Viewer不可进入的不透明盒子  
+    var appearance = new Cesium.PerInstanceColorAppearance( {  
+        translucent : false,  
+        closed : true  
+    } );  
+    //下面的代码效果同上  
+    var translucent = new Cesium.PerInstanceColorAppearance( {  
+        renderState : {  
+            depthTest : {  
+                enabled : true  
+            },  
+            cull : {  
+                enabled : true,  
+                face : Cesium.CullFace.BACK  
+            }  
+        }  
+    } );  
