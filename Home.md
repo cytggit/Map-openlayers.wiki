@@ -71,6 +71,9 @@ Cesium核心类Viewer：[戳这里](https://github.com/cytggit/Map-openlayers/wi
 
 Cesium Entity API简单例子：[戳这里](https://github.com/cytggit/Map-openlayers/wiki/Cesium-Entity-API%E7%AE%80%E5%8D%95%E4%BE%8B%E5%AD%90)
 
+Cesium Primitive API简单例子：[戳这里](https://github.com/cytggit/Map-openlayers/wiki/Cesium-Primitive-API%E7%AE%80%E5%8D%95%E4%BE%8B%E5%AD%90)
+
+
 ### 其他
 
 端口映射：[戳这里](https://github.com/cytggit/GD4Map/issues/1)
