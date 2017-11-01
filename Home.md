@@ -75,6 +75,8 @@ Cesium Primitive API简单例子：[戳这里](https://github.com/cytggit/Map-op
 
 Cesium 3D模型：[戳这里](https://github.com/cytggit/Map-openlayers/wiki/Cesium-3D%E6%A8%A1%E5%9E%8B)
 
+Cesium 镜头（Camera）：[戳这里](https://github.com/cytggit/Map-openlayers/wiki/Cesium-%E9%95%9C%E5%A4%B4%EF%BC%88Camera%EF%BC%89)
+
 ### 其他
 
 端口映射：[戳这里](https://github.com/cytggit/GD4Map/issues/1)
