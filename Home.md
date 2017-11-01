@@ -79,6 +79,8 @@ Cesium 3D模型：[戳这里](https://github.com/cytggit/Map-openlayers/wiki/Ces
 
 Cesium 镜头（Camera）：[戳这里](https://github.com/cytggit/Map-openlayers/wiki/Cesium-%E9%95%9C%E5%A4%B4%EF%BC%88Camera%EF%BC%89)
 
+Cesium 坐标变换：[戳这里](https://github.com/cytggit/Map-openlayers/wiki/Cesium-%E5%9D%90%E6%A0%87%E5%8F%98%E6%8D%A2)
+
 ### 其他
 
 端口映射：[戳这里](https://github.com/cytggit/GD4Map/issues/1)
