@@ -10,4 +10,4 @@ cesiumjs中可定制多种图层，可以使用www上很多地图提供商的图
 
 ### 地形介绍
 
-现在不用到，例子：[别人的介绍](http://blog.csdn.net/happyduoduo1/article/details/51942849)
+现在不用到，参考[别人的介绍](http://blog.csdn.net/happyduoduo1/article/details/51942849)
