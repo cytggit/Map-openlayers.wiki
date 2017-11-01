@@ -36,7 +36,7 @@ Cesium提供了以下默认鼠标行为：
 
 ### setView方式
 
-* Cartesian 方式
+* Cartesian 方式（加载从点看去的视野）
 
       // Cartesian 方式确定位置 
       view.camera.setView({
@@ -48,7 +48,7 @@ Cesium提供了以下默认鼠标行为：
         }
       });
 
-* Rectangle 方式
+* Rectangle 方式（加载矩形视野区域）
 
       // rectangle 方式
       view.camera.setView({
@@ -99,7 +99,7 @@ Cesium提供了以下默认鼠标行为：
       var range = 5000.0;
       view.camera.lookAt(center, new Cesium.HeadingPitchRange(heading, pitch, range));
 
-### 官网DEMO
+### 官网DEMO（覆写镜头移动）
 
     var viewer = new Cesium.Viewer('cesiumDemo',{
         baseLayerPicker: false,
@@ -110,7 +110,7 @@ Cesium提供了以下默认鼠标行为：
 
     var scene = viewer.scene;
     var canvas = viewer.canvas; // 获取画布
-    canvas.setAttribute('tabindex', '0'); // 获取焦点
+    canvas.setAttribute('tabindex', '0'); // 需要把焦点放在画布上
     canvas.onclick = function() {
         canvas.focus();
     };
@@ -134,7 +134,7 @@ Cesium提供了以下默认鼠标行为：
     var mousePosition;
     // 鼠标状态标志
     var flags = {
-        looking : false,
+        looking : false,//记录是否在查看地图，也就是记录是否点击了鼠标或键盘
         moveForward : false, // 向前
         moveBackward : false, // 向后
         moveUp : false,// 向上
@@ -143,25 +143,20 @@ Cesium提供了以下默认鼠标行为：
         moveRight : false// 向右
     };
 
+    //监听用户的输入
     var handler = new Cesium.ScreenSpaceEventHandler(canvas);
 
-    // 接收用户鼠标（手势）事件
+    //当鼠标左键按下时执行(拿到鼠标按下时的位置)
     handler.setInputAction(function(movement) {
-        // 处理鼠标按下事件
-        // movement: 接收值为一个对象，含有鼠标单击的x，y坐标
         flags.looking = true;
-        // 设置鼠标当前位置
         mousePosition = startMousePosition = Cesium.Cartesian3.clone(movement.position);
     }, Cesium.ScreenSpaceEventType.LEFT_DOWN);
-
+    //当鼠标移动时执行(拿到鼠标抬起时的位置)
     handler.setInputAction(function(movement) {
-        // 处理鼠标移动事件
-        // 更新鼠标位置
         mousePosition = movement.endPosition;
     }, Cesium.ScreenSpaceEventType.MOUSE_MOVE);
-
+    // 处理鼠标左键弹起事件
     handler.setInputAction(function(position) {
-        // 处理鼠标左键弹起事件
         flags.looking = false;
     }, Cesium.ScreenSpaceEventType.LEFT_UP);
 
@@ -184,7 +179,7 @@ Cesium提供了以下默认鼠标行为：
                 return undefined;
         }
     }
-    // 监听键盘按下事件
+    // 监听键盘按下（keydown）事件
     document.addEventListener('keydown', function(e) {
         // 获取键盘返回的标志
         var flagName = getFlagForKeyCode(e.keyCode);
@@ -193,7 +188,7 @@ Cesium提供了以下默认鼠标行为：
         }
     }, false);
 
-    // 监听键盘弹起时间
+    // 监听键盘弹起（keyup）时间
     document.addEventListener('keyup', function(e) {
         // 获取键盘返回的标志
         var flagName = getFlagForKeyCode(e.keyCode);
@@ -209,22 +204,24 @@ Cesium提供了以下默认鼠标行为：
         // 获取实例的相机对象
         var camera = viewer.camera;
 
+        //当按下鼠标左键时
         if (flags.looking) {
             // 获取画布的宽度
             var width = canvas.clientWidth;
             // 获取画布的高度
             var height = canvas.clientHeight;
 
-            // Coordinate (0.0, 0.0) will be where the mouse was clicked.
+            // 鼠标滑动的距离的x或y/网页可见区域的宽或者高
             var x = (mousePosition.x - startMousePosition.x) / width;
             var y = -(mousePosition.y - startMousePosition.y) / height;
-            var lookFactor = 0.05;
-
+            var lookFactor = 0.05;//这就是决定相机移动速度的参数
+            
+            //相机移动
             camera.lookRight(x * lookFactor);
             camera.lookUp(y * lookFactor);
         }
 
-        // 获取相机高度
+        // 获取相机高度，// 镜头移动的速度基于镜头离地球的高度
         // cartesianToCartographic(): 将笛卡尔坐标转化为地图坐标，方法返回Cartographic对象，包含经度、纬度、高度
         var cameraHeight = ellipsoid.cartesianToCartographic(camera.position).height;
 
