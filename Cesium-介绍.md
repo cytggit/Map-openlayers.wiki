@@ -40,7 +40,7 @@ Cesium是国外一个基于JavaScript编写的使用WebGL的地图引擎。Cesiu
 
 ### Viewer控件
 
-  [**传送门**](https://github.com/cytggit/Map-openlayers/wiki/Cesium%E6%A0%B8%E5%BF%83%E7%B1%BBViewer)
+  [**传送门**](https://github.com/cytggit/Map-openlayers/wiki/Cesium-%E6%A0%B8%E5%BF%83%E7%B1%BBViewer)
 
 ### Cesium Entity&Primitive API
 
@@ -50,11 +50,11 @@ Cesium是国外一个基于JavaScript编写的使用WebGL的地图引擎。Cesiu
 
 ### 地图图层
 
-  [传送门](https://github.com/cytggit/Map-openlayers/wiki/Cesium-%E5%9C%B0%E5%9B%BE%E5%9B%BE%E5%B1%82)
+  [传送门](https://github.com/cytggit/Map-openlayers/wiki/Cesium-%E5%9C%B0%E5%9B%BE%E5%9B%BE%E5%B1%82%E5%92%8C%E5%9C%B0%E5%BD%A2%E4%BB%8B%E7%BB%8D)
 
 ### 地形介绍
 
-  [传送门](https://github.com/cytggit/Map-openlayers/wiki/Cesium-%E5%9C%B0%E5%9B%BE%E5%9B%BE%E5%B1%82)
+  [传送门](https://github.com/cytggit/Map-openlayers/wiki/Cesium-%E5%9C%B0%E5%9B%BE%E5%9B%BE%E5%B1%82%E5%92%8C%E5%9C%B0%E5%BD%A2%E4%BB%8B%E7%BB%8D)
 
 ### 坐标变换
 
