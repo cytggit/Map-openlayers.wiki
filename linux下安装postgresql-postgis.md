@@ -33,6 +33,10 @@ service postgresql-9.2 restart
 
 setup打开5432的tcp（默认5432，可以不执行）
 
+vim /etc/sysconfig/iptables
+
+-A INPUT -m tcp -p tcp --dport 5432 -j ACCEPT
+
 service iptables restart
 
 或者：
