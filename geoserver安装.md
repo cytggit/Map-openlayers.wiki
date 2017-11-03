@@ -48,12 +48,21 @@
 
 ### linux下移植
 
-* 会遇到在多个服务器上部署相同的geoserver问题，一个个的分别部署很费时间。
+* 方式一、
 
-* 这时，只需把同版本的geoserver.war放入tomcat的webapp下。
+会遇到在多个服务器上部署相同的geoserver问题，一个个的分别部署很费时间。
 
-* 部署完一台服务器后，把geoserver/data/workspaces下各文件夹拷进新的服务器。
+这时，只需把同版本的geoserver.war放入tomcat的webapp下。
 
+部署完一台服务器后，把geoserver/data/workspaces下各文件夹拷进新的服务器。
+
+* 方式二、
+
+cd geoserver/
+
+jar -cvfM0 geoserver.war ./
+
+scp geoserver.war进新的服务器
 
 ### geoserver解决跨域问题
 
