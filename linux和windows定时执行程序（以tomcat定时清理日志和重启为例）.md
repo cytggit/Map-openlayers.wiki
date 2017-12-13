@@ -4,6 +4,7 @@
 
       crontab -e
       > 10 0 * * * /home/SomeSH/del_catalina.sh
+      service crond restart
 
 del_catalina.sh如下：
 
