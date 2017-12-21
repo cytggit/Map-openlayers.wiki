@@ -1,3 +1,8 @@
+* 去除Cesium的logo和版本信息
+
+        viewer._cesiumWidget._creditContainer.style.display="none";  
+
+
 * 对entity的操作：添加、隐藏、修改、去除、居中显示
 
         Var rainEntity=viewer.entities.add({
