@@ -25,7 +25,9 @@ arcgis安装插件data interoperability：[戳这里](https://github.com/cytggit
 
 linux下手动安装GCC：[戳这里](https://github.com/cytggit/Map-openlayers/wiki/linux%E4%B8%8B%E6%89%8B%E5%8A%A8%E5%AE%89%E8%A3%85GCC)
 
-linux下安装postgresql postgis：[戳这里](https://github.com/cytggit/something/wiki/linux%E4%B8%8B%E5%AE%89%E8%A3%85postgresql-postgis)
+linux下postgresql的主从备份：[戳这里](https://github.com/cytggit/Map-openlayers/wiki/linux%E4%B8%8Bpostgresql%E7%9A%84%E4%B8%BB%E4%BB%8E%E5%A4%87%E4%BB%BD)
+
+linux下安装postgresql postgis：[戳这里](https://github.com/cytggit/Map-openlayers/wiki/linux%E4%B8%8B%E5%AE%89%E8%A3%85postgresql-%E4%B8%BB%E4%BB%8E%E5%A4%87%E4%BB%BD%EF%BC%88pg_basebackup-%EF%BC%89)
 
 linux下安装pgrouting：[戳这里](https://github.com/cytggit/something/wiki/linux%E4%B8%8B%E5%AE%89%E8%A3%85pgrouting)
 
