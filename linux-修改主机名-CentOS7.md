@@ -1,3 +1,9 @@
+## 查看系统版本
+
+        cat /etc/issue
+        或者
+        cat /etc/redhat-release
+
 ## 修改主机名
 
 在CentOS或RHEL中，有三种定义的主机名：静态的（static），瞬态的（transient），以及灵活的（pretty）。
