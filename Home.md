@@ -93,4 +93,4 @@ linux和windows定时执行程序：[戳这里](https://github.com/cytggit/Map-o
 
 linux 修改主机名 CentOS7：[戳这里](https://github.com/cytggit/Map-openlayers/wiki/linux-%E4%BF%AE%E6%94%B9%E4%B8%BB%E6%9C%BA%E5%90%8D-CentOS7)
 
-firewalld和systemctl相关：[戳这里](https://github.com/cytggit/Map-openlayers/wiki/firewalld%E5%92%8Csystemctl%E7%9B%B8%E5%85%B3)
+centos7 firewalld(防火墙)和systemctl(开机启动服务)相关：[戳这里](https://github.com/cytggit/Map-openlayers/wiki/centos7--firewalld(%E9%98%B2%E7%81%AB%E5%A2%99)%E5%92%8Csystemctl(%E5%BC%80%E6%9C%BA%E5%90%AF%E5%8A%A8%E6%9C%8D%E5%8A%A1)%E7%9B%B8%E5%85%B3)
