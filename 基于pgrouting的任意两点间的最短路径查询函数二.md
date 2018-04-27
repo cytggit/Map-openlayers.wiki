@@ -52,10 +52,9 @@
         
         select  ST_ClosestPoint(v_startLine, ST_Geometryfromtext('point('|| startx ||' ' || starty ||')',4326)) into v_statpoint;    
         select  ST_ClosestPoint(v_endLine, ST_GeometryFromText('point('|| endx ||' ' || endy ||')',4326)) into v_endpoint;    
-        
-            
+                    
         --最短路径    
-        execute 'SELECT st_linemerge(st_union(b.geom)) ' ||   
+        execute 'SELECT st_linemerge(st_union(st_astext(b.geom))) ' ||   
         'FROM pgr_kdijkstraPath(    
         ''SELECT id as id, source, target, length as cost FROM ' || tbl ||''','    
         ||v_startTarget || ', ' ||'array['||v_endSource||'] , false, false    
@@ -64,14 +63,20 @@
         WHERE a.id3=b.id    
         GROUP by id1    
         ORDER by id1' into v_res ;    
-        
-        --如果找不到最短路径，就返回null    
-        --if(v_res is null) then    
-        --    return null;    
-        --end if;    
-            
-        --将v_res,v_startLine,v_endLine进行拼接    
-        select  st_linemerge(ST_Union(array[v_res,v_startLine,v_endLine])) into v_res;    
+				
+        select st_setsrid(st_astext(v_res), 4326) into v_res ;
+
+        --如果v_res已包含  v_startLine或 v_endLine，不做拼接
+        if(v_res is null) or (ST_Distance(v_res,v_statpoint) > 0.000000001) then    
+            --将v_res,v_startLine进行拼接    
+            select  st_linemerge(ST_Union(array[st_astext(v_res),st_astext(v_startLine)])) into v_res;    
+            select st_setsrid(st_astext(v_res), 4326) into v_res ;
+        end if;    
+        if(v_res is null) or (ST_Distance(v_res,v_endpoint) > 0.000000001) then 
+            --将v_res,v_endLine进行拼接    
+            select  st_linemerge(ST_Union(array[st_astext(v_res),st_astext(v_endLine)])) into v_res;   
+            select st_setsrid(st_astext(v_res), 4326) into v_res ;
+        end if;  
             
         select  ST_Line_Locate_Point(v_res, v_statpoint) into v_perStart;    
         select  ST_Line_Locate_Point(v_res, v_endpoint) into v_perEnd;    
@@ -86,11 +91,9 @@
         SELECT ST_Line_SubString(v_res,v_perStart, v_perEnd) into v_shPath;    
              
         return v_shPath;    
-        
-            
-            
+      
     end;    
-    
+        
 SQL如下（已经过调整和测试！）：
 
     -- Function: public.pgr_fromatob(character varying, double precision, double precision, double precision, double precision)
@@ -140,10 +143,9 @@ SQL如下（已经过调整和测试！）：
         
         select  ST_ClosestPoint(v_startLine, ST_Geometryfromtext('point('|| startx ||' ' || starty ||')',4326)) into v_statpoint;    
         select  ST_ClosestPoint(v_endLine, ST_GeometryFromText('point('|| endx ||' ' || endy ||')',4326)) into v_endpoint;    
-        
-            
+                    
         --最短路径    
-        execute 'SELECT st_linemerge(st_union(b.geom)) ' ||   
+        execute 'SELECT st_linemerge(st_union(st_astext(b.geom))) ' ||   
         'FROM pgr_kdijkstraPath(    
         ''SELECT id as id, source, target, length as cost FROM ' || tbl ||''','    
         ||v_startTarget || ', ' ||'array['||v_endSource||'] , false, false    
@@ -152,14 +154,20 @@ SQL如下（已经过调整和测试！）：
         WHERE a.id3=b.id    
         GROUP by id1    
         ORDER by id1' into v_res ;    
-        
-        --如果找不到最短路径，就返回null    
-        --if(v_res is null) then    
-        --    return null;    
-        --end if;    
-            
-        --将v_res,v_startLine,v_endLine进行拼接    
-        select  st_linemerge(ST_Union(array[v_res,v_startLine,v_endLine])) into v_res;    
+				
+        select st_setsrid(st_astext(v_res), 4326) into v_res ;
+
+        --如果v_res已包含  v_startLine或 v_endLine，不做拼接
+        if(v_res is null) or (ST_Distance(v_res,v_statpoint) > 0.000000001) then    
+            --将v_res,v_startLine进行拼接    
+            select  st_linemerge(ST_Union(array[st_astext(v_res),st_astext(v_startLine)])) into v_res;    
+            select st_setsrid(st_astext(v_res), 4326) into v_res ;
+        end if;    
+        if(v_res is null) or (ST_Distance(v_res,v_endpoint) > 0.000000001) then 
+            --将v_res,v_endLine进行拼接    
+            select  st_linemerge(ST_Union(array[st_astext(v_res),st_astext(v_endLine)])) into v_res;   
+            select st_setsrid(st_astext(v_res), 4326) into v_res ;
+        end if;  
             
         select  ST_Line_Locate_Point(v_res, v_statpoint) into v_perStart;    
         select  ST_Line_Locate_Point(v_res, v_endpoint) into v_perEnd;    
@@ -174,9 +182,7 @@ SQL如下（已经过调整和测试！）：
         SELECT ST_Line_SubString(v_res,v_perStart, v_perEnd) into v_shPath;    
              
         return v_shPath;    
-        
-            
-            
+      
     end;    
     $BODY$
     LANGUAGE plpgsql VOLATILE
