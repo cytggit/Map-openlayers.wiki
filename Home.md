@@ -2,9 +2,9 @@
 
 ### メモ
 
-* 平台：centos
+* 平台：centos7
 
-* 数据库：postgresql+postgis（boost）
+* 数据库：postgresql+postgis（boost）+pgronting
 
 * 绘图：arcgis（Data Interoperability），qgis
 
@@ -12,9 +12,7 @@
 
 * 发布：geoserver（jdk）
 
-* 前端：html+js+ol3
-
-* 空间计算：pgronting
+* 前端：html+js+ol3+cesium
 
 ### 工具安装
 
