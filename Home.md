@@ -89,7 +89,9 @@ Cesium 坐标变换：[戳这里](https://github.com/cytggit/Map-openlayers/wiki
 
 端口映射：[戳这里](https://github.com/cytggit/GD4Map/issues/1)
 
-linux和windows定时执行程序：[戳这里](https://github.com/cytggit/Map-openlayers/wiki/linux%E5%92%8Cwindows%E5%AE%9A%E6%97%B6%E6%89%A7%E8%A1%8C%E7%A8%8B%E5%BA%8F%EF%BC%88%E4%BB%A5tomcat%E5%AE%9A%E6%97%B6%E6%B8%85%E7%90%86%E6%97%A5%E5%BF%97%E5%92%8C%E9%87%8D%E5%90%AF%E4%B8%BA%E4%BE%8B%EF%BC%89)
+linux和windows定期清理tomcat日志：[戳这里](https://github.com/cytggit/Map-openlayers/wiki/linux%E5%92%8Cwindows%E5%AE%9A%E6%97%B6%E6%89%A7%E8%A1%8C%E7%A8%8B%E5%BA%8F%EF%BC%88%E4%BB%A5tomcat%E5%AE%9A%E6%97%B6%E6%B8%85%E7%90%86%E6%97%A5%E5%BF%97%E5%92%8C%E9%87%8D%E5%90%AF%E4%B8%BA%E4%BE%8B%EF%BC%89)
+
+linux定期监测tomcat状态：[戳这里](https://github.com/cytggit/Map-openlayers/wiki/linux%E5%AE%9A%E6%9C%9F%E7%9B%91%E6%B5%8Btomcat%E7%8A%B6%E6%80%81)
 
 linux 修改主机名 CentOS7：[戳这里](https://github.com/cytggit/Map-openlayers/wiki/linux-%E4%BF%AE%E6%94%B9%E4%B8%BB%E6%9C%BA%E5%90%8D-CentOS7)
 
