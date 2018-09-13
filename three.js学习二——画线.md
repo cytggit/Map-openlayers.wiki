@@ -29,4 +29,4 @@
 
 ### 实例
 
-![sample](http://localhost:63342/%E5%88%9D%E7%BA%A7%E6%95%99%E7%A8%8Br73/chapter2/2-2.html?_ijt=p1hha2lo5psojmt6e3ebbnq27q)
+![sample](https://github.com/cytggit/Map-openlayers/blob/master/images/sample1.png)
