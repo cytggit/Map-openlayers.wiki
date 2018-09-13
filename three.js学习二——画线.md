@@ -33,18 +33,20 @@
 
 核心代码如下：
 
-            function initObject() {
-                for ( var i = 0; i <= 20; i ++ ) {
-                    var geometry = new THREE.Geometry();
-                    geometry.vertices.push( new THREE.Vector3( - 500, ( i * 50 ) - 500, 0 ) );
-                    geometry.vertices.push( new THREE.Vector3( 500, ( i * 50 ) - 500, 0 ) );
-                    var color1 = new THREE.Color( 0x444444 ), color2 = new THREE.Color( 0xFF0000 );
-                    geometry.colors.push( color1, color2 );
+      function initObject() {
+        for ( var i = 0; i <= 20; i ++ ) {
+          var geometry = new THREE.Geometry();
+          geometry.vertices.push( new THREE.Vector3( - 500, ( i * 50 ) - 500, 0 ) );
+          geometry.vertices.push( new THREE.Vector3( 500, ( i * 50 ) - 500, 0 ) );
+          var color1 = new THREE.Color( 0x444444 ), color2 = new THREE.Color( 0xFF0000 );
+          geometry.colors.push( color1, color2 );
 
-                    for(var j = 0; j <= 20; j ++ ){
-                        var line = new THREE.Line( geometry, new THREE.LineBasicMaterial( { vertexColors: true, opacity: 0.2 } ) );
-                        line.position.z = ( j * 50 ) - 500;
-                        scene.add( line );
-					}
-                }
-            }
+          for(var j = 0; j <= 20; j ++ ){
+            var line = new THREE.Line( geometry, new THREE.LineBasicMaterial( { 
+               vertexColors: true, opacity: 0.2
+            } ) );
+            line.position.z = ( j * 50 ) - 500;
+            scene.add( line );
+          }
+        }
+      }
