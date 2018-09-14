@@ -22,3 +22,6 @@
          // 循环执行animate函数
          requestAnimationFrame( animate );
        } 
+
+### 程序性能
+
