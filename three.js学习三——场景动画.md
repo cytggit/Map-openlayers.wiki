@@ -25,3 +25,44 @@
 
 ### 程序性能
 
+* 介绍 
+
+在Three.js中，性能由一个性能监视器来管理：https://github.com/mrdoob/stats.js 
+
+1. FPS表示：上一秒的帧数，这个值越大越好，一般都为60左右。
+
+2. MS表示：渲染一帧需要的毫秒数，这个数字是越小越好。
+
+* 应用方式
+
+      var stats = new Stats();
+      stats.setMode(1); // 0: fps, 1: ms
+      // 将stats的界面对应左上角
+      stats.domElement.style.position = 'absolute';
+      stats.domElement.style.left = '0px';
+      stats.domElement.style.top = '0px';
+      document.body.appendChild( stats.domElement );
+      setInterval( function () {
+          stats.begin();
+          // 你的每一帧的代码
+          stats.end();
+      }, 1000 / 60 );
+
+* 实例
+
+      var stats = new Stats();
+      stats.domElement.style.position = 'absolute';
+      stats.domElement.style.left = '0px';
+      stats.domElement.style.top = '0px';
+      document.body.appendChild( stats.domElement );
+          // 部分代码，只需调用update()函数
+          function animation()
+            {
+                //renderer.clear();
+                //camera.position.x =camera.position.x +1;
+		mesh.position.x-=1;
+                renderer.render(scene, camera);
+                requestAnimationFrame(animation);
+
+                stats.update();
+            }
