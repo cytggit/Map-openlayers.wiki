@@ -7,18 +7,18 @@
 
 ### 画线
 
+在Threejs中，一条线由点，材质和颜色组成。 
+
       // 声明一个几何体
       var geometry = new THREE.Geometry(); 
       // 定义线条颜色-由顶点决定
       var color1 = new THREE.Color( 0x444444 ), color2 = new THREE.Color( 0xFF0000 );
-      // 定义线条的顶点
+      geometry.colors.push( color1, color2 );
+      // 定义生成线条的形状
       var p1 = new THREE.Vector3( -100, 0, 100 );
       var p2 = new THREE.Vector3(  100, 0, -100 );
-      // 生成线条的形状
       geometry.vertices.push(p1);
       geometry.vertices.push(p2);
-      geometry.colors.push( color1, color2 );
-
       // 定义线条的材质
       var material = new THREE.LineBasicMaterial( { vertexColors: true } );
 
@@ -40,11 +40,10 @@
           geometry.vertices.push( new THREE.Vector3( 500, ( i * 50 ) - 500, 0 ) );
           var color1 = new THREE.Color( 0x444444 ), color2 = new THREE.Color( 0xFF0000 );
           geometry.colors.push( color1, color2 );
+          var material = new THREE.LineBasicMaterial( { vertexColors: true,  opacity: 0.2 } );
 
           for(var j = 0; j <= 20; j ++ ){
-            var line = new THREE.Line( geometry, new THREE.LineBasicMaterial( { 
-               vertexColors: true, opacity: 0.2
-            } ) );
+            var line = new THREE.Line( geometry, material );
             line.position.z = ( j * 50 ) - 500;
             scene.add( line );
           }
