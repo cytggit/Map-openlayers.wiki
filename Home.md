@@ -34,6 +34,8 @@ postgresql存储数据：[戳这里](https://github.com/cytggit/something/wiki/p
 
 AR导航webar：[戳这里](https://github.com/cytggit/Map-openlayers/wiki/WEBGIS%E5%BA%94%E7%94%A8%EF%BC%88WebAR%EF%BC%89)
 
+语音搜索和语言导航：[戳这里](https://github.com/cytggit/Map-openlayers/wiki/WEBGIS%E5%BA%94%E7%94%A8%EF%BC%88%E8%AF%AD%E9%9F%B3%E8%BE%93%E5%85%A5-%E8%AF%AD%E9%9F%B3%E5%90%88%E6%88%90%EF%BC%89)
+
 ### その他
 
 端口映射：[戳这里](https://github.com/cytggit/GD4Map/issues/1)
