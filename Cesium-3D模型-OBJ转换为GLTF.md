@@ -4,6 +4,12 @@
 
       看网上资料
 
+* or 升级nodejs
+
+      npm cache clean -f
+      sudo npm install -g n
+      sudo n stable
+
 * npm 
 
       yum install npm
