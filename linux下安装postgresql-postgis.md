@@ -9,8 +9,10 @@ yum install postgresql92-server postgresql92-contrib postgresql92  postgresql92-
   （rpm -Uvh http://yum.postgresql.org/9.4/redhat/rhel-7-x86_64/pgdg-centos94-9.4-1.noarch.rpm）
 
   （yum update）
+   
+  （yum -y install epel-release）
 
-  （yum install postgresql94-server postgresql94-contrib ）
+  （yum install postgresql94-server postgresql94-contrib postgis2_94 ）
   
 * 初始化：
 
