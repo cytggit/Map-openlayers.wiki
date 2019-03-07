@@ -9,6 +9,10 @@
       npm cache clean -f
       sudo npm install -g n
       sudo n stable
+      vim /etc/profile
+      export NODE_HOME=/usr/local/n/versions/node/11.10.1
+      export PATH=$NODE_HOME/bin:$PATH
+      source /etc/profile
 
 * npm 
 
