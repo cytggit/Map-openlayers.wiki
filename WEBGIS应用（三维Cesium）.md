@@ -14,6 +14,8 @@ Cesium 地图图层和地形介绍：[戳这里](https://github.com/cytggit/Map-
 
 Cesium 3D模型：[戳这里](https://github.com/cytggit/Map-openlayers/wiki/Cesium-3D%E6%A8%A1%E5%9E%8B)
 
+Cesium 3D模型 OBJ转换为GLTF：[戳这里](https://github.com/cytggit/Map-openlayers/wiki/Cesium-3D%E6%A8%A1%E5%9E%8B-OBJ%E8%BD%AC%E6%8D%A2%E4%B8%BAGLTF)
+
 Cesium 镜头（Camera）：[戳这里](https://github.com/cytggit/Map-openlayers/wiki/Cesium-%E9%95%9C%E5%A4%B4%EF%BC%88Camera%EF%BC%89)
 
 Cesium 坐标变换：[戳这里](https://github.com/cytggit/Map-openlayers/wiki/Cesium-%E5%9D%90%E6%A0%87%E5%8F%98%E6%8D%A2)
