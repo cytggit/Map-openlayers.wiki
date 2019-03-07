@@ -38,4 +38,6 @@ _注释1_：node npm install Error: CERT_UNTRUSTED
 
 1. cd obj2gltf 根目录
 
-2. node bin/obj2gltf.js -i obj/OBJ.obj -o gltf.gltf
+2. node bin/obj2gltf.js -i obj/OBJ.obj -o gltf.gltf（注释2）
+
+_注释2_：修改obj和mtl文件名时，记得把obj文件内容里关联的mtl文件名改掉
