@@ -49,3 +49,5 @@ linux 修改主机名 CentOS7：[戳这里](https://github.com/cytggit/Map-openl
 centos7 firewalld(防火墙)和systemctl(开机启动服务)相关：[戳这里](https://github.com/cytggit/Map-openlayers/wiki/centos7--firewalld(%E9%98%B2%E7%81%AB%E5%A2%99)%E5%92%8Csystemctl(%E5%BC%80%E6%9C%BA%E5%90%AF%E5%8A%A8%E6%9C%8D%E5%8A%A1)%E7%9B%B8%E5%85%B3)
 
 github上传突破100M限制：[戳这里](https://github.com/cytggit/Map-openlayers/wiki/github%E4%B8%8A%E4%BC%A0%E7%AA%81%E7%A0%B4100M%E9%99%90%E5%88%B6)
+
+linux 批量替换某一目录下的某些文件的特定字符：[戳这里](https://github.com/cytggit/Map-openlayers/wiki/linux-%E6%89%B9%E9%87%8F%E6%9B%BF%E6%8D%A2%E6%9F%90%E4%B8%80%E7%9B%AE%E5%BD%95%E4%B8%8B%E7%9A%84%E6%9F%90%E4%BA%9B%E6%96%87%E4%BB%B6%E7%9A%84%E7%89%B9%E5%AE%9A%E5%AD%97%E7%AC%A6)
