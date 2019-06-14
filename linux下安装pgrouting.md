@@ -40,7 +40,7 @@
         export MANPATH=/opt/pgsql/9.6.1/share/man:$MANPATH
 
 * 编译：mkdir build && cd build && cmake  .. && make && sudo make install
-* 生成的libpgrouting-2.3.so放入/usr/pgsql-9.4/lib/，sql放入/usr/pgsql-9.4/share/extension
+* 生成的libpgrouting-2.3.so放入/usr/pgsql-9.6/lib/，sql放入/usr/pgsql-9.6/share/extension
 
 #  **linux下安装pgrouting**   方法2
 ## **安装方法1的依赖库**
