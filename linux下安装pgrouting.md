@@ -45,6 +45,6 @@
 #  **linux下安装pgrouting**   方法2
 ## **安装方法1的依赖库**
 ## **直接安装**
-* yum install pgrouting94
+* yum install pgrouting96
 * su postgres
-* psql -d testdb -U postgres -W -f /usr/pgsql-9.4/share/contrib/pgrouting-2.0/pgrouting.sql
+* psql -d testdb -U postgres -W -f /usr/pgsql-9.6/share/contrib/pgrouting-2.0/pgrouting.sql
