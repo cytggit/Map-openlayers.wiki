@@ -15,7 +15,7 @@
 * 下载：[https://gmplib.org/](https://gmplib.org/)
 * 编译：./configure && make && make check && make install
 
-### mfpr：
+### mpfr：
 * 下载：[http://www.mpfr.org/](http://www.mpfr.org/)
 * 编译：./configure --with-gmp-include=/usr/local/include --with-gmp-lib=/usr/local/lib && make && make check && make install
 
