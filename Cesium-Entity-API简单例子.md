@@ -409,7 +409,8 @@ EntityCollection对象是一个从Entity Id到Entity的关联数组，其提供�
             style : Cesium.LabelStyle.FILL_AND_OUTLINE,  
             outlineWidth : 2,  
             verticalOrigin : Cesium.VerticalOrigin.BOTTOM, //垂直方向以底部来计算标签的位置  
-            pixelOffset : new Cesium.Cartesian2( 0, -9 )   //偏移量  
+            pixelOffset : new Cesium.Cartesian2( 0, -9 ),  //偏移量  
+            NearFarScalar : scaleByDistance: new Cesium.NearFarScalar(2000, 1, 8000, 0),图标或文字随视角缩放
         }  
         billboard : { //图标  
             image : 'http://localhost:81/images/2015/02-02/Philadelphia_Phillies.png',  
