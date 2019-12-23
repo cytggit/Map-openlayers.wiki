@@ -118,4 +118,23 @@ pg_restore ...
 
 修改pg_hba.conf中的MD5为trust，重启postgresql，无密码登录后修改新密码，再把pg_hba.conf的MD5改回来
 
+* 多数据库多表连接查询
+
+1、create extension dblink;
+
+2、例子（INSERT）：
+
+      INSERT INTO point SELECT
+		A."name",
+		A.geom
+      FROM
+	dblink (
+		'host=127.0.0.1 dbname=test user=postgres password=postgres',
+		'SELECT "name",geom from point'
+	) AS A (
+		"name" TEXT,
+		"geom" geometry (Point, 4326),
+	);
+
+
 
