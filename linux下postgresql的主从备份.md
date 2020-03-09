@@ -10,7 +10,7 @@
 
 主从的postgres的版本、环境等最好都一致，否则可能产生奇奇怪怪的问题。
 
-centos、postgresql-9.2
+centos、postgresql-9.6
 
 * 安装postgresql
 
@@ -20,8 +20,8 @@ centos、postgresql-9.2
 
 1. 添加环境变量
 
-       echo 'PATH=$PATH:/usr/pgsql-9.2/bin' >> /etc/profile
-       echo 'PGDATA=/var/lib/pgsql/9.2/data' >> /etc/profile
+       echo 'PATH=$PATH:/usr/pgsql-9.6/bin' >> /etc/profile
+       echo 'PGDATA=/var/lib/pgsql/9.6/data' >> /etc/profile
        source /etc/profile   #使其生效
 
 2. 新建主从同步的专用账号
@@ -51,21 +51,21 @@ centos、postgresql-9.2
 
 5. 重启数据库
 
-切换到postgres后 pg_ctl -D $PGDATA start （如果有报错，可直接看到报错的具体信息）  或者直接service postgresql-9.2 restart
+切换到postgres后 pg_ctl -D $PGDATA start （如果有报错，可直接看到报错的具体信息）  或者直接service postgresql-9.6 restart
 
 ### postgresql 的从配置
 
 1. 添加环境变量
 
-       echo 'PATH=$PATH:/usr/pgsql-9.2/bin' >> /etc/profile
-       echo 'PGDATA=/var/lib/pgsql/9.2/data' >> /etc/profile
+       echo 'PATH=$PATH:/usr/pgsql-9.6/bin' >> /etc/profile
+       echo 'PGDATA=/var/lib/pgsql/9.6/data' >> /etc/profile
        source /etc/profile   #使其生效
 
 2. 暂停postgresql服务
 
 切换到postgres后 pg_ctl -D $PGDATA stop
 
-3. 检查/var/lib/pgsql/9.2/data目录，清空就好
+3. 检查/var/lib/pgsql/9.6/data目录，清空就好
 
 4. 拷贝主库数据（root下执行）
 
@@ -73,9 +73,9 @@ centos、postgresql-9.2
 
 5. 配置recovery.conf
 
-进/var/lib/pgsql/9.2/data目录
+进/var/lib/pgsql/9.6/data目录
 
-       cp -pir /usr/pgsql-9.2/share/recovery.conf.sample recovery.conf
+       cp -pir /usr/pgsql-9.6/share/recovery.conf.sample recovery.conf
 编辑
 
        standby_mode = on  # 这个说明这台机器为从库
