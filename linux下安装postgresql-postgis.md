@@ -136,5 +136,15 @@ pg_restore ...
 		"geom" geometry (Point, 4326),
 	);
 
+* 存在多个pg报错
 
+报错： 
+
+psql: symbol lookup error: psql: undefined symbol: PQsetErrorContextVisibility
+
+解决：
+
+      ldd psql | grep libpq
+      mv /lib64/libpq.so.5 /lib64/libpq.so.5.bak
+      ln -sfn /usr/local/postgresql/lib/libpq.so.5 /lib64/libpq.so.5
 
